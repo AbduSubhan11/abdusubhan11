@@ -49,14 +49,6 @@ Building intelligent agents, RAG-powered systems, and automated workflows that c
 
 ---
 
-###  GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abduSubhan11&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abduSubhan11&layout=compact&theme=transparent&hide_border=true)
-
----
-
 ###  Let's Connect
 
 I'm always interested in building useful products, solving challenging problems, and collaborating on meaningful projects.
