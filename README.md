@@ -1,10 +1,8 @@
-# Hey, I'm Abdu Subhan 👋
+# Abdu Subhan 
 
 ### Software Developer | AI Agents & Business Automation | Full-Stack Development
 
 I build scalable digital products and intelligent automation systems that help businesses solve real operational problems.
-
-My work focuses on combining **AI, software engineering, and business automation** to create practical solutions — from AI-powered assistants and CRM systems to custom web applications and SaaS platforms.
 
 -  Building AI Agents and intelligent business automation workflows.
 -  Developing full-stack web applications and custom software.
@@ -26,7 +24,7 @@ My work focuses on combining **AI, software engineering, and business automation
 
 **AI & Automation**
 
-`OpenAI API` `OpenAI Agents SDK` `LangChain` `LangGraph` `n8n` `RAG`
+`Custom AI Agent` `OpenAI API` `OpenAI Agents SDK` `LangChain` `LangGraph` `n8n` `RAG`
 
 **Databases & Infrastructure**
 
