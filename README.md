@@ -6,15 +6,15 @@ I build scalable digital products and intelligent automation systems that help b
 
 My work focuses on combining **AI, software engineering, and business automation** to create practical solutions — from AI-powered assistants and CRM systems to custom web applications and SaaS platforms.
 
-- 🤖 Building AI Agents and intelligent business automation workflows.
-- 💻 Developing full-stack web applications and custom software.
-- ⚙️ Integrating APIs, databases, and third-party services.
-- 🧠 Exploring Agentic AI, RAG systems, and LLM-powered applications.
-- 🚀 Turning business requirements into scalable digital solutions.
+-  Building AI Agents and intelligent business automation workflows.
+-  Developing full-stack web applications and custom software.
+-  Integrating APIs, databases, and third-party services.
+-  Exploring Agentic AI, RAG systems, and LLM-powered applications.
+-  Turning business requirements into scalable digital solutions.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 **Frontend Development**
 
@@ -38,7 +38,7 @@ My work focuses on combining **AI, software engineering, and business automation
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 **WebMentAI**
 AI-powered website analysis and maintenance platform designed to identify website issues and generate actionable reports.
@@ -51,7 +51,7 @@ Building intelligent agents, RAG-powered systems, and automated workflows that c
 
 ---
 
-### 📊 GitHub Statistics
+###  GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abduSubhan11&show_icons=true&theme=transparent&hide_border=true)
 
@@ -59,7 +59,7 @@ Building intelligent agents, RAG-powered systems, and automated workflows that c
 
 ---
 
-### 🤝 Let's Connect
+###  Let's Connect
 
 I'm always interested in building useful products, solving challenging problems, and collaborating on meaningful projects.
 
