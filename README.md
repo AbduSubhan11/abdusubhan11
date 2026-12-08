@@ -7,7 +7,7 @@ I build scalable digital products and intelligent automation systems that help b
 -  Building AI Agents and intelligent business automation workflows.
 -  Developing full-stack web applications and custom software.
 -  Integrating APIs, databases, and third-party services.
--  Exploring Agentic AI, RAG systems, and LLM-powered applications.
+-  Agentic AI, RAG systems, and LLM-powered applications.
 -  Turning business requirements into scalable digital solutions.
 
 ---
